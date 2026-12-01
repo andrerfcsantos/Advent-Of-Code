@@ -1,0 +1,4 @@
+_build/
+*.install
+# The repo root ignores lib/ (Python packaging); this is source code.
+!lib/

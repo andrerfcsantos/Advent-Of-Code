@@ -1,0 +1,5 @@
+(executable
+ (name main)
+ (public_name aoc)
+ (package aoc2026)
+ (libraries aoc unix))

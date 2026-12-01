@@ -1,0 +1,8 @@
+(include_subdirs unqualified)
+
+(library
+ (name aoc)
+ (libraries str)
+ (foreign_stubs
+  (language c)
+  (names clock_stubs)))
