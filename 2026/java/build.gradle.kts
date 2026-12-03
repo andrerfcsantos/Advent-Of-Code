@@ -7,6 +7,12 @@ plugins {
 group = "com.asantosdev"
 version = "1.0-SNAPSHOT"
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(24)
+    }
+}
+
 repositories {
     mavenCentral()
 }
@@ -39,6 +45,6 @@ tasks.test {
 spotless {
     java {
         target("src/**/*.java")
-        googleJavaFormat()
+        googleJavaFormat("1.28.0")
     }
 }
