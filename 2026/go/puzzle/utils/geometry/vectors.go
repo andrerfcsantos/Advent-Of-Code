@@ -5,12 +5,11 @@ type Vector2D struct {
 	DY int
 }
 
-func (v *Vector2D) ComponentX() int {
-	return v.DX
-}
-
-func (v *Vector2D) ComponentY() int {
-	return v.DY
+func (v Vector2D) CrossProduct() Vector2D {
+	return Vector2D{
+		DX: -v.DY,
+		DY: v.DX,
+	}
 }
 
 type Vector3D struct {
